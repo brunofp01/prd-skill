@@ -1,0 +1,33 @@
+{
+  "name": "prd-skill",
+  "id": "prd-skill",
+  "owner": {
+    "name": "brunofp01"
+  },
+  "metadata": {
+    "description": "Gera PRDs completos com 12 seções estruturadas, modelagem de dados SQL, RLS policies, plano de implementação incremental e critérios de aceite. Stack: Next.js + TypeScript + Supabase + Vercel + pnpm.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "prd-skill",
+      "source": "./",
+      "description": "Skill de PRD (Product Requirements Document) para features Next.js + Supabase + Vercel. Ativada automaticamente ao detectar intenção de construir algo.",
+      "version": "1.0.0",
+      "author": {
+        "name": "brunofp01"
+      },
+      "keywords": [
+        "prd",
+        "product-requirements",
+        "planning",
+        "feature",
+        "documentation",
+        "next.js",
+        "supabase",
+        "vercel"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

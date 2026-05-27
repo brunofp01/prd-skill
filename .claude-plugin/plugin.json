@@ -1,0 +1,11 @@
+{
+  "name": "prd-skill",
+  "description": "Gera PRDs (Product Requirements Documents) completos e estruturados para features de Next.js + Supabase + Vercel.",
+  "version": "1.0.0",
+  "author": {
+    "name": "brunofp01"
+  },
+  "license": "MIT",
+  "keywords": ["prd", "product-requirements", "planning", "feature", "documentation", "next.js", "supabase"],
+  "skills": ["./skills/prd"]
+}
